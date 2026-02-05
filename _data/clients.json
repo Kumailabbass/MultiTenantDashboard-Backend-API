@@ -1,0 +1,22 @@
+[
+  {
+    "_id": "60d5ed0b8d6a344c68853b03",
+    "name": "John Doe",
+    "email": "john.doe@example.com",
+    "phone": "555-555-5555",
+    "address": "123 Main St, Anytown, USA",
+    "company": "Doe Corp",
+    "notes": "VIP Client",
+    "user": "60d5ec4b8d6a344c68853b01"
+  },
+  {
+    "_id": "60d5ed0b8d6a344c68853b04",
+    "name": "Jane Smith",
+    "email": "jane.smith@example.com",
+    "phone": "555-555-5556",
+    "address": "456 Oak Ave, Anytown, USA",
+    "company": "Smith & Co.",
+    "notes": "New Client",
+    "user": "60d5ec4b8d6a344c68853b01"
+  }
+]

@@ -1,0 +1,33 @@
+[
+  {
+    "clientId": "60d5ed0b8d6a344c68853b03",
+    "items": [
+      {
+        "name": "Website Design",
+        "quantity": 1,
+        "price": 2500
+      },
+      {
+        "name": "Hosting (1 year)",
+        "quantity": 1,
+        "price": 300
+      }
+    ],
+    "totalAmount": 2800,
+    "status": "completed",
+    "user": "60d5ec4b8d6a344c68853b01"
+  },
+  {
+    "clientId": "60d5ed0b8d6a344c68853b04",
+    "items": [
+      {
+        "name": "Logo Design",
+        "quantity": 1,
+        "price": 500
+      }
+    ],
+    "totalAmount": 500,
+    "status": "pending",
+    "user": "60d5ec4b8d6a344c68853b01"
+  }
+]

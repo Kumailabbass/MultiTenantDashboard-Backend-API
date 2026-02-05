@@ -1,0 +1,16 @@
+[
+  {
+    "_id": "60d5ec4b8d6a344c68853b01",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "password": "password123",
+    "role": "admin"
+  },
+  {
+    "_id": "60d5ec4b8d6a344c68853b02",
+    "name": "Test User",
+    "email": "user@example.com",
+    "password": "password123",
+    "role": "user"
+  }
+]
